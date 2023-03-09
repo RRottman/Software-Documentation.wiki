@@ -9,15 +9,20 @@ In Flare documents are called projects. When you create a document in Flare, you
 
 # Create a project
 
-**Step 1:** Open the Flare application. You will automatically open in the start page. 
-
+**Step 1:** Open the Flare application. Your interface will automatically display a new workspace. 
 
 ****Step 2:**** From the left side menu select New Project. 
 ![](https://github.com/RRottman/Software-Documentation/blob/main/Step%201.png)
+
 **Step 3:** A form (a.k.a wizard) will popup. Complete the fields and select Next.  
+
 ![](https://github.com/RRottman/Software-Documentation/blob/main/Step%203.png)
+
 **Step 4:** On the next page choose a Template. Select Next.
-![](https://github.com/RRottman/Software-Documentation/blob/main/Step%204.png)
+
+
 **Step 5:** The next page says to Select Primary Target. Ignore this option for now. Select Finish.
+
+![](https://github.com/RRottman/Software-Documentation/blob/main/Step%205.png)
 
 If you want to discuss this documentation please email. Subject: Git MadCapFlare @ [rebeccarottman@gmail.com](mailto:rottmanrebecca@gmail.com)
