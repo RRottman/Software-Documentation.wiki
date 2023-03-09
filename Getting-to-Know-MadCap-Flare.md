@@ -20,3 +20,5 @@ In Flare documents are called projects. When you create a document in Flare, you
 **Step 4:** On the next page choose a Template. Select Next.
 
 **Step 5:** The next page says to Select Primary Target. Ignore this option for now. Select Finish.
+
+If you want to discuss this documentation please email. Subject: Git MadCapFlare @ [rebeccarottman@gmail.com](mailto:rottmanrebecca@gmail.com)
