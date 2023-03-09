@@ -10,13 +10,12 @@ In Flare documents are called projects. When you create a document in Flare, you
 
 # Create a project
 
-Step 1: Open the Flare application. You will automatically land on the start page. 
-From the left side menu select New Project. 
-A form (a.k.a wizard) will popup. Complete the fields and select Next.  
+**Step 1:** Open the Flare application. You will automatically land on the start page. 
 
+**Step 2:** From the left side menu select New Project. 
 
-On the next page choose a Template. Select Next.
+**Step 3:** A form (a.k.a wizard) will popup. Complete the fields and select Next.  
 
+**Step 4:** On the next page choose a Template. Select Next.
 
-
-The next page says to Select Primary Target. Ignore this option for now. Select Finish.
+**Step 5:** The next page says to Select Primary Target. Ignore this option for now. Select Finish.
