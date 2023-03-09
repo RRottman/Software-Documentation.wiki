@@ -10,7 +10,8 @@ In Flare documents are called projects. When you create a document in Flare, you
 
 # Create a project
 
-**Step 1:** Open the Flare application. You will automatically land on the start page. 
+**Step 1:** Open the Flare application. You will automatically open in the start page. 
+
 
 **Step 2:** From the left side menu select New Project. 
 
