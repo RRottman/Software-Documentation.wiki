@@ -1,4 +1,3 @@
-# Creating a Project
 Instructions for setting up a project in Flare. 
 This is the first step when using the program. 
   
@@ -13,8 +12,8 @@ In Flare documents are called projects. When you create a document in Flare, you
 **Step 1:** Open the Flare application. You will automatically open in the start page. 
 
 
-**Step 2:** From the left side menu select New Project. 
-
+****Step 2:**** From the left side menu select New Project. 
+![](https://github.com/RRottman/Software-Documentation/blob/main/Step%201.png)
 **Step 3:** A form (a.k.a wizard) will popup. Complete the fields and select Next.  
 
 **Step 4:** On the next page choose a Template. Select Next.
