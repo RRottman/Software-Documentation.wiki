@@ -15,7 +15,7 @@ In Flare documents are called projects. When you create a document in Flare, you
 ****Step 2:**** From the left side menu select New Project. 
 ![](https://github.com/RRottman/Software-Documentation/blob/main/Step%201.png)
 **Step 3:** A form (a.k.a wizard) will popup. Complete the fields and select Next.  
-
+![](https://github.com/RRottman/Software-Documentation/blob/main/Step%203.png)
 **Step 4:** On the next page choose a Template. Select Next.
 
 **Step 5:** The next page says to Select Primary Target. Ignore this option for now. Select Finish.
