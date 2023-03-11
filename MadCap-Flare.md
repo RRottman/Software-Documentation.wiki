@@ -7,7 +7,7 @@ You must [register](https://www.madcapsoftware.com/products/flare/) for a Flare 
 # What is a project?
 In Flare documents are called projects. When you create a document in Flare, you create a project.
 
-# Create a project
+# Create a new project using a template.
 
 **Step 1:** Open the Flare application. Your interface will automatically display a new workspace. 
 
@@ -16,10 +16,8 @@ In Flare documents are called projects. When you create a document in Flare, you
 
 **Step 3:** A form (a.k.a wizard) will popup. Complete the fields and select Next.  
 
-![](https://github.com/RRottman/Software-Documentation/blob/main/Step%203.png)
-
 **Step 4:** On the next page choose a Template. Select Next.
-
+![](https://github.com/RRottman/Software-Documentation/blob/main/Step%203.png)
 
 **Step 5:** The next page says to Select Primary Target. Ignore this option for now. Select Finish.
 
